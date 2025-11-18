@@ -24,7 +24,7 @@
     <header class="bg-white border-b border-gray-100 shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
             <div class="text-2xl font-extrabold text-blue-800 tracking-wider">
-                <a href="index.html">BOUND & BEYOND</a>
+                <a href="#">BOUND & BEYOND</a>
             </div>
             <nav class="flex items-center space-x-6 text-gray-600 font-medium">
                 <a href="{{ route('shop.index') }}" class="hover:text-blue-600 transition duration-150">Shop</a>
@@ -55,7 +55,7 @@
                         <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email address</label>
                            <input id="email" name="email" type="email" value="{{ old('email') }}" autocomplete="email" required 
                                class="appearance-none block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
-                               placeholder="you@example.com">
+                               placeholder="Carlpogi@example.com">
                            @error('email') <p class="mt-1 text-sm text-red-600">{{ $message }}</p> @enderror
                     </div>
 
@@ -101,20 +101,7 @@
         </div>
     </main>
 
-    <footer class="bg-gray-900 text-white mt-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-gray-700 pb-8 mb-8">
-                <div><h5 class="text-xl font-extrabold mb-4 text-blue-300">Bound & Beyond</h5><p class="text-sm text-gray-400">Your source for premium, inspiring office stationery.</p></div>
-                <div><h6 class="font-semibold mb-4 text-gray-200">Shop</h6><ul class="space-y-2 text-sm text-gray-400"><li><a href="shop.html" class="hover:text-blue-400 transition">All Products</a></li><li><a href="#" class="hover:text-blue-400 transition">Writing Instruments</a></li><li><a href="#" class="hover:text-blue-400 trancacts</a></li><li><a href="#" class="hover:text-blue-400 transition">Office Tools</a></li></ul></div>
-                <div><h6 class="font-semibold mb-4 text-gray-200">Company</h6><ul class="space-y-2 text-sm text-gray-400"><li><a href="#" class="hover:text-blue-400 transition">About Us</a></li><li><a href="#" class="hover:text-blue-400 transition">Careers</a></li><li><a href="#" class="hover:text-blue-400 transition">Privacy Policy</a></li><li><a href="#" class="hover:text-blue-400 transition">Terms of Service</a></li></ul></div>
-                <div><h6 class="font-semibold mb-4 text-gray-200">Support</h6><ul class="space-y-2 text-sm text-gray-400"><li>Email: carldelacruz0321@gmail.com</li><li><a href="#" class="hover:text-blue-400 transition">FAQs</a></li><li><a href="#" class="hover:text-blue-400 transition">Returns & Exchanges</a></li></ul></div>
-            </div>
-            <div class="text-center text-sm text-gray-500 pt-4">
-                &copy; 2025 Bound & Beyond. All rights reserved.
-            </div>
-        </div>
-    </footer>
-    
+        
     <script>
         lucide.createIcons();
     </script>

@@ -18,8 +18,13 @@ use App\Http\Controllers\NewArrivalsController;
 
 // --- Public/Frontend Routes ---
 
-// Home Page
-Route::get('/', [HomeController::class, 'index'])->name('home');
+// Home Page: redirect guests to login, authenticated users to dashboard
+Route::get('/', function () {
+    if (auth()->check()) {
+        return redirect()->route('dashboard');
+    }
+    return redirect()->route('login');
+})->name('home');
 
 // Public Shop Routes
 Route::get('/shop', [ShopController::class, 'index'])->name('shop.index');
