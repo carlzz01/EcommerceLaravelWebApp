@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g1)"/>
+  <g fill="#1f2937" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="50%" y="45%" font-size="60" text-anchor="middle">Write</text>
+    <text x="50%" y="58%" font-size="40" text-anchor="middle">Your Story</text>
+  </g>
+</svg>
