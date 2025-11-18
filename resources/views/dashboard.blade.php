@@ -35,7 +35,7 @@
             </div>
             <nav class="flex items-center space-x-6 text-gray-600 font-medium">
                 <a href="{{ route('shop.index') }}" class="hover:text-blue-600 transition duration-150">Shop</a>
-                <a href="{{ route('profile.edit') }}" class="text-blue-600 font-bold transition duration-150 border-b-2 border-blue-600">Dashboard</a>
+                <a href="{{ route('dashboard') }}" class="text-blue-600 font-bold transition duration-150 border-b-2 border-blue-600">Dashboard</a>
                 {{-- Add Logout Form --}}
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
